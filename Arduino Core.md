@@ -15,9 +15,9 @@ Escribimos en el buscador Arduino SAMD Boards 32 bit M0 e instalamos
 
 * Para agregar soporte de nuestra tarjeta Meow Meow al Arduino IDE, inicia Arduino y abre la ventana Preferencias (Archivo> Preferencias). Ahora copia y pega la siguiente URL en el campo de entrada 'URLs adicionales del Administrador de tableros':
 
-[[/assets/3.png]]
-
 https://electroniccats.github.io/Arduino_Boards_Index/package_electroniccats_index.json
+
+[[/assets/3.png]]
 
 [[/assets/4.png]]
 
