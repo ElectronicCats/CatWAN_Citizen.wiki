@@ -1,4 +1,6 @@
-## Sensor pines
+Para llevar a cabo la programación con Arduino IDE y cada uno de los sensores es necesario agregar las librerías de la tabla siguiente, para leer los datos de CO y NO2 (MICS4514) y los niveles de ruidos (LM324) son directamente entradas analógicas las cuales se mencionan en la tabla.   
+
+## Pines de los sensores
 |Metricas|Sensor|Pin Arduino|Nombre en hoja de datos|Librería| 
 |-|:-:|:-:|:-:|:-:|
 |Rayos UV|**VMEL6075**|I2C|SDA/SCL|SparkFun_VEML6075_Arduino_Library|
