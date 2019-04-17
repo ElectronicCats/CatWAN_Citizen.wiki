@@ -1,4 +1,4 @@
-Para llevar a cabo la programación con Arduino IDE y cada uno de los sensores es necesario agregar las librerías de la tabla siguiente, para leer los datos de CO y NO2 (MICS4514) y los niveles de ruidos (LM324) son directamente entradas analógicas las cuales se mencionan en la tabla.   
+Para llevar a cabo la programación con Arduino IDE y cada uno de los sensores es necesario agregar las librerías de la tabla siguiente, para leer los datos de CO y NO2 (MICS4514) y los niveles de ruidos (Micrófono) son directamente entradas analógicas las cuales se mencionan en la tabla.   
 
 ## Pines de los sensores
 |Metricas|Sensor|Pin Arduino|Nombre en hoja de datos|Librería| 
@@ -8,4 +8,4 @@ Para llevar a cabo la programación con Arduino IDE y cada uno de los sensores e
 |CO2, eCO2|**CCS811**|I2C|SDA/SCL|Adafruit_CCS811|
 |Humo de cigarro|**MAX30105**|I2C|SDA/SCL||
 |CO/NO2|**MICS4514**|A1(IN)=NO2 A2(IN)=CO  D9(OUT)=PRE HEATING|NO2=ADC_OX  CO=ADC_NO2 PRE_HEATING|N/A (Datos lectura análogica)|
-|Nivel de sonido|**LM324**| A0=DECIBEL|ENVOL|N/A (Datos lectura análogica)|
+|Nivel de sonido|**Micrófono**| A0=DECIBEL|ENVOL|N/A (Datos lectura análogica)|
