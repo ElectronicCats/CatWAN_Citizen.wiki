@@ -3,7 +3,7 @@ Para llevar a cabo la programación con Arduino IDE y cada uno de los sensores e
 ## Pines de los sensores
 |Metricas|Sensor|Pin Arduino|Nombre en hoja de datos|Librería|Link scketch ejemplo| 
 |-|:-:|:-:|:-:|:-:|
-|Rayos UV|**VMEL6075**|I2C|SDA/SCL|SparkFun_VEML6075_Arduino_Library|https://github.com/ElectronicCats/CatWAN_Citizen/blob/master/Firmware/read_VEML6075/read_VEML6075.ino|
+|Rayos UV|**VMEL6075**|I2C|SDA/SCL|SparkFun_VEML6075_Arduino_Library|https://github.com/ElectronicCats/CatWAN_Citizen/blob/master/Firmware/read_VEML6075/read_VEML6075.ino
 |Presión atmósferica/ temperatura / humedad|**BME280**|I2C|SDA/SCL|SparkFunBME280|
 |CO2, eCO2|**CCS811**|I2C|SDA/SCL|Adafruit_CCS811|
 |Humo de cigarro|**MAX30105**|I2C|SDA/SCL||
